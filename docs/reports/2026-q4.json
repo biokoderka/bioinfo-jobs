@@ -1,48 +1,48 @@
 {
- "offers": 356,
- "relevant": 190,
- "employers": 43,
- "with_salary": 33,
- "remote": 12,
- "poland": 54,
+ "offers": 382,
+ "relevant": 206,
+ "employers": 44,
+ "with_salary": 57,
+ "remote": 14,
+ "poland": 56,
  "regions": [
   [
    "USA",
-   139
+   148
   ],
   [
    "Europe",
-   113
+   125
   ],
   [
    "Poland",
-   54
+   56
   ],
   [
    "Other",
-   38
+   39
   ],
   [
    "Remote",
-   12
+   14
   ]
  ],
  "sectors": [
   [
-   "Pharma/Biotech",
-   172
+   "Academia",
+   198
   ],
   [
-   "Academia",
-   123
+   "Pharma/Biotech",
+   119
   ],
   [
    "Clinical",
-   59
+   60
   ],
   [
    "Government/Public",
-   1
+   4
   ],
   [
    "Startup",
@@ -52,19 +52,19 @@
  "levels": [
   [
    "Mid",
-   173
+   187
   ],
   [
    "Senior",
-   95
+   99
   ],
   [
    "PostDoc",
-   53
+   59
   ],
   [
    "PI/Lead",
-   21
+   23
   ],
   [
    "Intern",
@@ -77,79 +77,79 @@
  ],
  "skills": [
   [
-   "genomics",
-   35,
-   18.4
-  ],
-  [
    "AI",
-   32,
-   16.8
+   60,
+   29.1
   ],
   [
-   "biostatistics",
-   24,
-   12.6
+   "genomics",
+   55,
+   26.7
   ],
   [
    "R",
-   18,
-   9.5
-  ],
-  [
-   "omics",
-   12,
-   6.3
-  ],
-  [
-   "single cell",
-   11,
-   5.8
-  ],
-  [
-   "immunology",
-   11,
-   5.8
-  ],
-  [
-   "machine learning",
-   11,
-   5.8
-  ],
-  [
-   "multi-omics",
-   9,
-   4.7
-  ],
-  [
-   "drug discovery",
-   9,
-   4.7
-  ],
-  [
-   "proteomics",
-   8,
-   4.2
-  ],
-  [
-   "epidemiology",
-   7,
-   3.7
-  ],
-  [
-   "microbiology",
-   7,
-   3.7
+   52,
+   25.2
   ],
   [
    "Python",
-   6,
-   3.2
+   48,
+   23.3
   ],
   [
-   "neurobiology",
-   5,
-   2.6
+   "machine learning",
+   37,
+   18.0
+  ],
+  [
+   "omics",
+   31,
+   15.0
+  ],
+  [
+   "biostatistics",
+   29,
+   14.1
+  ],
+  [
+   "single cell",
+   28,
+   13.6
+  ],
+  [
+   "immunology",
+   27,
+   13.1
+  ],
+  [
+   "proteomics",
+   24,
+   11.7
+  ],
+  [
+   "HPC",
+   22,
+   10.7
+  ],
+  [
+   "multi-omics",
+   20,
+   9.7
+  ],
+  [
+   "drug discovery",
+   19,
+   9.2
+  ],
+  [
+   "oncology",
+   16,
+   7.8
+  ],
+  [
+   "transcriptomics",
+   15,
+   7.3
   ]
  ],
  "top_employers": [
@@ -159,7 +159,7 @@
   ],
   [
    "Roche",
-   12
+   14
   ],
   [
    "Flatiron Health",
@@ -190,7 +190,7 @@
    4
   ],
   [
-   "GSK",
+   "AstraZeneca",
    3
   ],
   [
@@ -198,28 +198,32 @@
    3
   ],
   [
-   "AstraZeneca",
+   "GSK",
    3
   ]
  ],
  "salaries": {
+  "USD · Mid": {
+   "n": 13,
+   "median": 160000
+  },
   "USD · All levels": {
+   "n": 21,
+   "median": 158050
+  },
+  "USD · Senior": {
    "n": 6,
    "median": 152000
-  },
-  "USD · Mid": {
-   "n": 3,
-   "median": 160000
   }
  },
  "sources": [
   [
    "JobRxiv",
-   250
+   274
   ],
   [
    "Company boards (Greenhouse, Lever, Workday)",
-   80
+   82
   ],
   [
    "Other boards & manual",
@@ -227,7 +231,7 @@
   ]
  ],
  "quarter": "Q4 2026",
- "coverage": "2026-10-01 – 2026-11-23",
+ "coverage": "2026-10-01 – 2026-11-30",
  "in_progress": true,
- "generated": "2026-11-23"
+ "generated": "2026-11-30"
 }
