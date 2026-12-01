@@ -63,6 +63,7 @@ body {
   display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center;
 }
 #top-banner a:hover { text-decoration: underline; }
+#top-banner a[hidden] { display: none; }
 #top-banner .tb-tag {
   font-family: 'DM Mono', monospace; font-size: 10px; font-weight: 600;
   background: rgba(255,255,255,0.2); border-radius: 20px; padding: 2px 8px;
@@ -319,13 +320,20 @@ body {
 <body>
 
 <div id="top-banner">
-  <a href="https://www.instagram.com/biokoderka" target="_blank" rel="noopener">
+  <a class="tb-cal" href="https://www.naffy.io/biokoderka/kalendarz-bioinformatyczny-24-kroki-od-nie-wiem-od-czego-zaczac-do-planu-na-2027-how?utm_source=bioinfojobs&utm_medium=referral&utm_campaign=kalendarz-2027&utm_content=top-banner" target="_blank" rel="noopener" data-umami-event="kalendarz-click" data-umami-event-place="bioinfojobs-top-banner">
+    <span class="tb-tag">🎄 NEW · PL</span>
+    <span><strong>Kalendarz bioinformatyczny</strong>: 24 steps from “I don’t know where to start” to your 2027 plan</span>
+    <span class="tb-tag">See it →</span>
+  </a>
+  <a class="tb-ig" hidden href="https://www.instagram.com/biokoderka" target="_blank" rel="noopener">
     <span class="tb-tag">📢 FREE</span>
     <span>Fresh premium LinkedIn jobs — posted weekly on the <strong>@biokoderka</strong> broadcast channel on Instagram</span>
     <span class="tb-tag">Follow →</span>
   </a>
   <button class="tb-close" onclick="closeBanner()" title="Close">✕</button>
 </div>
+<script>/* Calendar promo runs until 31 Dec 2026, then the Instagram banner comes back */
+if(new Date() >= new Date('2027-01-01T00:00:00+01:00')){document.querySelector('#top-banner .tb-cal').remove();document.querySelector('#top-banner .tb-ig').hidden=false;}</script>
 
 <div id="header">
   <div id="logo">
