@@ -2,17 +2,17 @@
  "offers": 586,
  "relevant": 328,
  "employers": 57,
- "with_salary": 66,
- "remote": 28,
+ "with_salary": 67,
+ "remote": 27,
  "poland": 0,
  "regions": [
   [
    "USA",
-   261
+   263
   ],
   [
    "Europe",
-   195
+   194
   ],
   [
    "Other",
@@ -20,17 +20,17 @@
   ],
   [
    "Remote",
-   28
+   27
   ]
  ],
  "sectors": [
   [
    "Pharma/Biotech",
-   264
+   262
   ],
   [
    "Academia",
-   233
+   235
   ],
   [
    "Clinical",
@@ -79,8 +79,8 @@
   ],
   [
    "AI",
-   61,
-   18.6
+   63,
+   19.2
   ],
   [
    "biostatistics",
@@ -109,13 +109,13 @@
   ],
   [
    "machine learning",
-   18,
-   5.5
+   19,
+   5.8
   ],
   [
    "omics",
-   16,
-   4.9
+   17,
+   5.2
   ],
   [
    "multi-omics",
@@ -123,14 +123,14 @@
    3.7
   ],
   [
-   "immunology",
+   "NGS",
    11,
    3.4
   ],
   [
-   "NGS",
-   10,
-   3.0
+   "immunology",
+   11,
+   3.4
   ],
   [
    "biological data",
@@ -201,15 +201,15 @@
  "salaries": {
   "USD · Senior": {
    "n": 9,
-   "median": 175000
+   "median": 172500
   },
   "USD · All levels": {
-   "n": 27,
-   "median": 162000
+   "n": 28,
+   "median": 157100
   },
   "USD · Mid": {
-   "n": 13,
-   "median": 146500
+   "n": 14,
+   "median": 145850
   },
   "USD · PI/Lead": {
    "n": 5,
@@ -241,5 +241,5 @@
  "quarter": "Q3 2026",
  "coverage": "2026-07-01 – 2026-09-30",
  "in_progress": false,
- "generated": "2026-11-30"
+ "generated": "2026-12-07"
 }

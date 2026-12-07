@@ -1,26 +1,26 @@
 {
- "offers": 382,
- "relevant": 206,
- "employers": 44,
- "with_salary": 57,
+ "offers": 408,
+ "relevant": 214,
+ "employers": 46,
+ "with_salary": 46,
  "remote": 14,
- "poland": 56,
+ "poland": 57,
  "regions": [
   [
    "USA",
-   148
+   157
   ],
   [
    "Europe",
-   125
+   140
   ],
   [
    "Poland",
-   56
+   57
   ],
   [
    "Other",
-   39
+   40
   ],
   [
    "Remote",
@@ -30,19 +30,19 @@
  "sectors": [
   [
    "Academia",
-   198
+   194
   ],
   [
    "Pharma/Biotech",
-   119
+   148
   ],
   [
    "Clinical",
-   60
+   63
   ],
   [
    "Government/Public",
-   4
+   2
   ],
   [
    "Startup",
@@ -52,15 +52,15 @@
  "levels": [
   [
    "Mid",
-   187
+   198
   ],
   [
    "Senior",
-   99
+   105
   ],
   [
    "PostDoc",
-   59
+   68
   ],
   [
    "PI/Lead",
@@ -78,78 +78,78 @@
  "skills": [
   [
    "AI",
-   60,
-   29.1
+   64,
+   29.9
   ],
   [
    "genomics",
-   55,
-   26.7
+   56,
+   26.2
   ],
   [
    "R",
-   52,
-   25.2
+   47,
+   22.0
   ],
   [
    "Python",
-   48,
-   23.3
+   42,
+   19.6
   ],
   [
    "machine learning",
    37,
-   18.0
+   17.3
   ],
   [
    "omics",
-   31,
+   32,
    15.0
   ],
   [
-   "biostatistics",
-   29,
-   14.1
-  ],
-  [
-   "single cell",
-   28,
-   13.6
-  ],
-  [
    "immunology",
-   27,
+   28,
    13.1
   ],
   [
-   "proteomics",
-   24,
-   11.7
+   "biostatistics",
+   28,
+   13.1
   ],
   [
-   "HPC",
-   22,
-   10.7
+   "single cell",
+   26,
+   12.1
   ],
   [
    "multi-omics",
+   22,
+   10.3
+  ],
+  [
+   "proteomics",
    20,
-   9.7
+   9.3
+  ],
+  [
+   "HPC",
+   19,
+   8.9
   ],
   [
    "drug discovery",
-   19,
-   9.2
+   17,
+   7.9
   ],
   [
    "oncology",
-   16,
-   7.8
+   17,
+   7.9
   ],
   [
    "transcriptomics",
    15,
-   7.3
+   7.0
   ]
  ],
  "top_employers": [
@@ -178,6 +178,10 @@
    5
   ],
   [
+   "AstraZeneca",
+   4
+  ],
+  [
    "Altos Labs",
    4
   ],
@@ -190,10 +194,6 @@
    4
   ],
   [
-   "AstraZeneca",
-   3
-  ],
-  [
    "Bristol Myers Squibb",
    3
   ],
@@ -203,27 +203,31 @@
   ]
  ],
  "salaries": {
-  "USD · Mid": {
-   "n": 13,
-   "median": 160000
+  "USD · Senior": {
+   "n": 5,
+   "median": 150000
   },
   "USD · All levels": {
-   "n": 21,
-   "median": 158050
-  },
-  "USD · Senior": {
-   "n": 6,
+   "n": 10,
    "median": 152000
+  },
+  "USD · Mid": {
+   "n": 4,
+   "median": 170250
+  },
+  "EUR · All levels": {
+   "n": 3,
+   "median": 57546
   }
  },
  "sources": [
   [
    "JobRxiv",
-   274
+   299
   ],
   [
    "Company boards (Greenhouse, Lever, Workday)",
-   82
+   83
   ],
   [
    "Other boards & manual",
@@ -231,7 +235,7 @@
   ]
  ],
  "quarter": "Q4 2026",
- "coverage": "2026-10-01 – 2026-11-30",
+ "coverage": "2026-10-01 – 2026-12-07",
  "in_progress": true,
- "generated": "2026-11-30"
+ "generated": "2026-12-07"
 }

@@ -30,11 +30,11 @@
  "sectors": [
   [
    "Pharma/Biotech",
-   177
+   178
   ],
   [
    "Academia",
-   137
+   136
   ],
   [
    "Clinical",
@@ -101,13 +101,13 @@
   ],
   [
    "AI",
-   29,
-   13.9
+   28,
+   13.5
   ],
   [
    "machine learning",
-   27,
-   13.0
+   26,
+   12.5
   ],
   [
    "proteomics",
@@ -145,14 +145,14 @@
    6.2
   ],
   [
-   "multi-omics",
+   "omics",
    12,
    5.8
   ],
   [
-   "deep learning",
-   11,
-   5.3
+   "multi-omics",
+   12,
+   5.8
   ],
   [
    "immunology",
@@ -245,5 +245,5 @@
  "quarter": "Q2 2026",
  "coverage": "2026-04-23 – 2026-06-30",
  "in_progress": false,
- "generated": "2026-11-30"
+ "generated": "2026-12-07"
 }
