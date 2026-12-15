@@ -2,7 +2,7 @@
  "offers": 586,
  "relevant": 328,
  "employers": 57,
- "with_salary": 67,
+ "with_salary": 66,
  "remote": 27,
  "poland": 0,
  "regions": [
@@ -26,15 +26,15 @@
  "sectors": [
   [
    "Pharma/Biotech",
-   262
+   263
   ],
   [
    "Academia",
-   235
+   233
   ],
   [
    "Clinical",
-   75
+   76
   ],
   [
    "Startup",
@@ -89,8 +89,8 @@
   ],
   [
    "oncology",
-   27,
-   8.2
+   28,
+   8.5
   ],
   [
    "proteomics",
@@ -109,8 +109,8 @@
   ],
   [
    "machine learning",
-   19,
-   5.8
+   20,
+   6.1
   ],
   [
    "omics",
@@ -199,21 +199,21 @@
   ]
  ],
  "salaries": {
-  "USD · Senior": {
-   "n": 9,
-   "median": 172500
+  "USD · Mid": {
+   "n": 13,
+   "median": 146500
   },
   "USD · All levels": {
-   "n": 28,
-   "median": 157100
-  },
-  "USD · Mid": {
-   "n": 14,
-   "median": 145850
+   "n": 26,
+   "median": 157250
   },
   "USD · PI/Lead": {
    "n": 5,
    "median": 280500
+  },
+  "USD · Senior": {
+   "n": 8,
+   "median": 173750
   },
   "GBP · All levels": {
    "n": 4,
@@ -241,5 +241,5 @@
  "quarter": "Q3 2026",
  "coverage": "2026-07-01 – 2026-09-30",
  "in_progress": false,
- "generated": "2026-12-07"
+ "generated": "2026-12-15"
 }

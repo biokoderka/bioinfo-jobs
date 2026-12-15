@@ -1,44 +1,44 @@
 {
- "offers": 408,
- "relevant": 214,
- "employers": 46,
- "with_salary": 46,
- "remote": 14,
- "poland": 57,
+ "offers": 457,
+ "relevant": 242,
+ "employers": 47,
+ "with_salary": 49,
+ "remote": 13,
+ "poland": 61,
  "regions": [
   [
    "USA",
-   157
+   175
   ],
   [
    "Europe",
-   140
+   164
   ],
   [
    "Poland",
-   57
+   61
   ],
   [
    "Other",
-   40
+   44
   ],
   [
    "Remote",
-   14
+   13
   ]
  ],
  "sectors": [
   [
    "Academia",
-   194
+   232
   ],
   [
    "Pharma/Biotech",
-   148
+   152
   ],
   [
    "Clinical",
-   63
+   70
   ],
   [
    "Government/Public",
@@ -52,15 +52,15 @@
  "levels": [
   [
    "Mid",
-   198
+   227
   ],
   [
    "Senior",
-   105
+   115
   ],
   [
    "PostDoc",
-   68
+   77
   ],
   [
    "PI/Lead",
@@ -68,7 +68,7 @@
   ],
   [
    "Intern",
-   8
+   9
   ],
   [
    "Junior",
@@ -78,84 +78,84 @@
  "skills": [
   [
    "AI",
-   64,
-   29.9
+   71,
+   29.3
   ],
   [
    "genomics",
-   56,
-   26.2
+   63,
+   26.0
   ],
   [
    "R",
-   47,
-   22.0
+   56,
+   23.1
   ],
   [
    "Python",
-   42,
-   19.6
-  ],
-  [
-   "machine learning",
-   37,
-   17.3
+   52,
+   21.5
   ],
   [
    "omics",
-   32,
-   15.0
+   39,
+   16.1
   ],
   [
-   "immunology",
-   28,
-   13.1
+   "machine learning",
+   39,
+   16.1
   ],
   [
    "biostatistics",
-   28,
-   13.1
+   34,
+   14.0
   ],
   [
    "single cell",
-   26,
-   12.1
+   33,
+   13.6
+  ],
+  [
+   "immunology",
+   32,
+   13.2
   ],
   [
    "multi-omics",
-   22,
-   10.3
+   30,
+   12.4
   ],
   [
    "proteomics",
-   20,
-   9.3
-  ],
-  [
-   "HPC",
-   19,
-   8.9
-  ],
-  [
-   "drug discovery",
-   17,
-   7.9
+   26,
+   10.7
   ],
   [
    "oncology",
-   17,
-   7.9
+   22,
+   9.1
+  ],
+  [
+   "drug discovery",
+   21,
+   8.7
+  ],
+  [
+   "HPC",
+   18,
+   7.4
   ],
   [
    "transcriptomics",
-   15,
+   17,
    7.0
   ]
  ],
  "top_employers": [
   [
    "ICON",
-   17
+   18
   ],
   [
    "Roche",
@@ -174,11 +174,15 @@
    6
   ],
   [
+   "Moderna",
+   5
+  ],
+  [
    "LatchBio",
    5
   ],
   [
-   "AstraZeneca",
+   "GSK",
    4
   ],
   [
@@ -190,44 +194,36 @@
    4
   ],
   [
-   "Moderna",
+   "AstraZeneca",
    4
   ],
   [
    "Bristol Myers Squibb",
    3
-  ],
-  [
-   "GSK",
-   3
   ]
  ],
  "salaries": {
+  "USD · Mid": {
+   "n": 6,
+   "median": 164247
+  },
+  "USD · All levels": {
+   "n": 11,
+   "median": 154000
+  },
   "USD · Senior": {
    "n": 5,
    "median": 150000
-  },
-  "USD · All levels": {
-   "n": 10,
-   "median": 152000
-  },
-  "USD · Mid": {
-   "n": 4,
-   "median": 170250
-  },
-  "EUR · All levels": {
-   "n": 3,
-   "median": 57546
   }
  },
  "sources": [
   [
    "JobRxiv",
-   299
+   345
   ],
   [
    "Company boards (Greenhouse, Lever, Workday)",
-   83
+   86
   ],
   [
    "Other boards & manual",
@@ -235,7 +231,7 @@
   ]
  ],
  "quarter": "Q4 2026",
- "coverage": "2026-10-01 – 2026-12-07",
+ "coverage": "2026-10-01 – 2026-12-15",
  "in_progress": true,
- "generated": "2026-12-07"
+ "generated": "2026-12-15"
 }
