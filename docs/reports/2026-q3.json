@@ -2,7 +2,7 @@
  "offers": 586,
  "relevant": 328,
  "employers": 57,
- "with_salary": 66,
+ "with_salary": 68,
  "remote": 27,
  "poland": 0,
  "regions": [
@@ -26,15 +26,15 @@
  "sectors": [
   [
    "Pharma/Biotech",
-   263
+   259
   ],
   [
    "Academia",
-   233
+   236
   ],
   [
    "Clinical",
-   76
+   77
   ],
   [
    "Startup",
@@ -74,63 +74,68 @@
  "skills": [
   [
    "genomics",
-   77,
-   23.5
+   80,
+   24.4
   ],
   [
    "AI",
-   63,
-   19.2
+   66,
+   20.1
   ],
   [
    "biostatistics",
+   30,
+   9.1
+  ],
+  [
+   "oncology",
    29,
    8.8
   ],
   [
-   "oncology",
-   28,
-   8.5
+   "proteomics",
+   27,
+   8.2
   ],
   [
-   "proteomics",
+   "drug discovery",
+   26,
+   7.9
+  ],
+  [
+   "single cell",
    25,
    7.6
   ],
   [
-   "drug discovery",
-   24,
-   7.3
-  ],
-  [
-   "single cell",
-   22,
-   6.7
-  ],
-  [
    "machine learning",
-   20,
-   6.1
+   23,
+   7.0
   ],
   [
    "omics",
-   17,
-   5.2
+   19,
+   5.8
   ],
   [
    "multi-omics",
+   13,
+   4.0
+  ],
+  [
+   "NGS",
+   13,
+   4.0
+  ],
+  [
+   "immunology",
    12,
    3.7
   ],
   [
-   "NGS",
-   11,
-   3.4
-  ],
-  [
-   "immunology",
-   11,
-   3.4
+   "transcriptomics",
+   9,
+   2.7
   ],
   [
    "biological data",
@@ -139,13 +144,8 @@
   ],
   [
    "spatial transcriptomics",
-   7,
-   2.1
-  ],
-  [
-   "transcriptomics",
-   7,
-   2.1
+   8,
+   2.4
   ]
  ],
  "top_employers": [
@@ -200,20 +200,20 @@
  ],
  "salaries": {
   "USD · Mid": {
-   "n": 13,
-   "median": 146500
+   "n": 15,
+   "median": 150000
   },
   "USD · All levels": {
-   "n": 26,
-   "median": 157250
+   "n": 29,
+   "median": 162000
+  },
+  "USD · Senior": {
+   "n": 9,
+   "median": 172500
   },
   "USD · PI/Lead": {
    "n": 5,
    "median": 280500
-  },
-  "USD · Senior": {
-   "n": 8,
-   "median": 173750
   },
   "GBP · All levels": {
    "n": 4,
@@ -241,5 +241,5 @@
  "quarter": "Q3 2026",
  "coverage": "2026-07-01 – 2026-09-30",
  "in_progress": false,
- "generated": "2026-12-15"
+ "generated": "2026-12-21"
 }

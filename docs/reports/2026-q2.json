@@ -2,7 +2,7 @@
  "offers": 370,
  "relevant": 208,
  "employers": 77,
- "with_salary": 21,
+ "with_salary": 20,
  "remote": 36,
  "poland": 23,
  "regions": [
@@ -245,5 +245,5 @@
  "quarter": "Q2 2026",
  "coverage": "2026-04-23 – 2026-06-30",
  "in_progress": false,
- "generated": "2026-12-15"
+ "generated": "2026-12-21"
 }
